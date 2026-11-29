@@ -47,8 +47,8 @@ html(lang="ja")
         div.col-12
           textarea(name="content" rows="4" placeholder="Ctrl(Command)+Enterで送信できます").form-control
           input(type="hidden" name="oneTimeToken" value=oneTimeToken)
-    // 画像選択
-    div.col-12
+        // 画像選択
+        div.col-12
           label.form-label(for="image-input")
             i.bi-image.me-1
             | 画像をプレビュー
@@ -56,8 +56,9 @@ html(lang="ja")
             type="file"
             accept="image/jpeg,image/png,image/gif,image/webp"
           )
-    // プレビュー表示
-    div.col-12#image-preview-container.d-none
+
+        // プレビュー表示
+        div.col-12#image-preview-container.d-none
           img#image-preview.img-fluid.rounded(
             style="max-height: 180px;"
             alt="選択した画像"
@@ -67,7 +68,6 @@ html(lang="ja")
           )
             i.bi-trash.me-1
             | 画像を取り消す
-
         div.col-12
           button(type="submit").btn.btn-primary.float-end
             i.bi-send
